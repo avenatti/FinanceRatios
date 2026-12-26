@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/financeratio.png" width="800" alt="WitP Application Architecture and Data Flow">
+  <img src="img/financeratio.png" width="800" alt="finance banner">
 </p>
 
 
