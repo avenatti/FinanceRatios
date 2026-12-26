@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="img/financeratio.png" width="800" alt="WitP Application Architecture and Data Flow">
+</p>
+
+
 # FinanceRatios.js
 
 **Version 2.0.0 · MIT · Zero runtime dependencies**
