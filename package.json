@@ -1,0 +1,40 @@
+{
+  "name": "finance-ratios",
+  "version": "2.0.0",
+  "description": "Dependency-free financial ratios and analysis",
+  "author": "Bernard Avenatti",
+  "license": "MIT",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./types/index.d.mts",
+        "default": "./src/index.mjs"
+      },
+      "require": {
+        "types": "./types/index.d.cts",
+        "default": "./src/index.cjs"
+      }
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test",
+    "check": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "dist",
+    "types",
+    "FinanceRatios.js",
+    "FinanceRatios.min.js",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ]
+}

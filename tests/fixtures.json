@@ -1,0 +1,1251 @@
+[
+  {
+    "category": "liquidity",
+    "name": "currentRatio",
+    "args": [
+      "assets",
+      "liabilities"
+    ],
+    "formula": "assets/liabilities",
+    "inputs": [
+      200,
+      100
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "liquidity",
+    "name": "quickRatio",
+    "args": [
+      "assets",
+      "inventory",
+      "liabilities"
+    ],
+    "formula": "(assets-inventory)/liabilities",
+    "inputs": [
+      200,
+      50,
+      100
+    ],
+    "expected": 1.5
+  },
+  {
+    "category": "liquidity",
+    "name": "cashRatio",
+    "args": [
+      "cash",
+      "liabilities"
+    ],
+    "formula": "cash/liabilities",
+    "inputs": [
+      50,
+      100
+    ],
+    "expected": 0.5
+  },
+  {
+    "category": "liquidity",
+    "name": "workingCapital",
+    "args": [
+      "assets",
+      "liabilities"
+    ],
+    "formula": "assets-liabilities",
+    "inputs": [
+      200,
+      100
+    ],
+    "expected": 100.0
+  },
+  {
+    "category": "liquidity",
+    "name": "operatingCashFlowRatio",
+    "args": [
+      "cashFlow",
+      "liabilities"
+    ],
+    "formula": "cashFlow/liabilities",
+    "inputs": [
+      80,
+      100
+    ],
+    "expected": 0.8
+  },
+  {
+    "category": "liquidity",
+    "name": "defensiveInterval",
+    "args": [
+      "liquidAssets",
+      "dailyExpenses"
+    ],
+    "formula": "liquidAssets/dailyExpenses",
+    "inputs": [
+      100,
+      5
+    ],
+    "expected": 20.0
+  },
+  {
+    "category": "liquidity",
+    "name": "netWorkingCapitalToAssets",
+    "args": [
+      "workingCapital",
+      "assets"
+    ],
+    "formula": "workingCapital/assets",
+    "inputs": [
+      50,
+      200
+    ],
+    "expected": 0.25
+  },
+  {
+    "category": "leverage",
+    "name": "totalDebtRatio",
+    "args": [
+      "assets",
+      "equity"
+    ],
+    "formula": "(assets-equity)/assets",
+    "inputs": [
+      200,
+      120
+    ],
+    "expected": 0.4
+  },
+  {
+    "category": "leverage",
+    "name": "debtEquityRatio",
+    "args": [
+      "debt",
+      "equity"
+    ],
+    "formula": "debt/equity",
+    "inputs": [
+      80,
+      120
+    ],
+    "expected": 0.6666666666666666
+  },
+  {
+    "category": "leverage",
+    "name": "equityMultiplier",
+    "args": [
+      "assets",
+      "equity"
+    ],
+    "formula": "assets/equity",
+    "inputs": [
+      200,
+      100
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "leverage",
+    "name": "timesInterestEarnedRatio",
+    "args": [
+      "ebit",
+      "interest"
+    ],
+    "formula": "ebit/interest",
+    "inputs": [
+      60,
+      10
+    ],
+    "expected": 6.0
+  },
+  {
+    "category": "leverage",
+    "name": "cashCoverageRatio",
+    "args": [
+      "ebitda",
+      "interest"
+    ],
+    "formula": "ebitda/interest",
+    "inputs": [
+      80,
+      10
+    ],
+    "expected": 8.0
+  },
+  {
+    "category": "leverage",
+    "name": "debtToCapital",
+    "args": [
+      "debt",
+      "equity"
+    ],
+    "formula": "debt/(debt+equity)",
+    "inputs": [
+      40,
+      60
+    ],
+    "expected": 0.4
+  },
+  {
+    "category": "leverage",
+    "name": "equityRatio",
+    "args": [
+      "equity",
+      "assets"
+    ],
+    "formula": "equity/assets",
+    "inputs": [
+      60,
+      100
+    ],
+    "expected": 0.6
+  },
+  {
+    "category": "leverage",
+    "name": "netDebt",
+    "args": [
+      "debt",
+      "cash"
+    ],
+    "formula": "debt-cash",
+    "inputs": [
+      80,
+      20
+    ],
+    "expected": 60.0
+  },
+  {
+    "category": "leverage",
+    "name": "netDebtToEBITDA",
+    "args": [
+      "netDebt",
+      "ebitda"
+    ],
+    "formula": "netDebt/ebitda",
+    "inputs": [
+      60,
+      30
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "leverage",
+    "name": "debtServiceCoverage",
+    "args": [
+      "cashAvailable",
+      "debtService"
+    ],
+    "formula": "cashAvailable/debtService",
+    "inputs": [
+      120,
+      80
+    ],
+    "expected": 1.5
+  },
+  {
+    "category": "leverage",
+    "name": "longTermDebtToCapital",
+    "args": [
+      "longTermDebt",
+      "equity"
+    ],
+    "formula": "longTermDebt/(longTermDebt+equity)",
+    "inputs": [
+      30,
+      70
+    ],
+    "expected": 0.3
+  },
+  {
+    "category": "efficiency",
+    "name": "inventoryTurnover",
+    "args": [
+      "cogs",
+      "inventory"
+    ],
+    "formula": "cogs/inventory",
+    "inputs": [
+      300,
+      60
+    ],
+    "expected": 5.0
+  },
+  {
+    "category": "efficiency",
+    "name": "daysSalesInInventory",
+    "args": [
+      "turnover",
+      "days=365"
+    ],
+    "formula": "days/turnover",
+    "inputs": [
+      5
+    ],
+    "expected": 73.0
+  },
+  {
+    "category": "efficiency",
+    "name": "receivablesTurnover",
+    "args": [
+      "creditSales",
+      "receivables"
+    ],
+    "formula": "creditSales/receivables",
+    "inputs": [
+      400,
+      100
+    ],
+    "expected": 4.0
+  },
+  {
+    "category": "efficiency",
+    "name": "daysSalesInReceivables",
+    "args": [
+      "turnover",
+      "days=365"
+    ],
+    "formula": "days/turnover",
+    "inputs": [
+      5
+    ],
+    "expected": 73.0
+  },
+  {
+    "category": "efficiency",
+    "name": "totalAssetsTurnover",
+    "args": [
+      "sales",
+      "assets"
+    ],
+    "formula": "sales/assets",
+    "inputs": [
+      300,
+      100
+    ],
+    "expected": 3.0
+  },
+  {
+    "category": "efficiency",
+    "name": "capitalIntensity",
+    "args": [
+      "assets",
+      "sales"
+    ],
+    "formula": "assets/sales",
+    "inputs": [
+      100,
+      200
+    ],
+    "expected": 0.5
+  },
+  {
+    "category": "efficiency",
+    "name": "payablesTurnover",
+    "args": [
+      "creditPurchases",
+      "payables"
+    ],
+    "formula": "creditPurchases/payables",
+    "inputs": [
+      200,
+      50
+    ],
+    "expected": 4.0
+  },
+  {
+    "category": "efficiency",
+    "name": "daysPayablesOutstanding",
+    "args": [
+      "turnover",
+      "days=365"
+    ],
+    "formula": "days/turnover",
+    "inputs": [
+      5
+    ],
+    "expected": 73.0
+  },
+  {
+    "category": "efficiency",
+    "name": "cashConversionCycle",
+    "args": [
+      "inventoryDays",
+      "receivableDays",
+      "payableDays"
+    ],
+    "formula": "inventoryDays+receivableDays-payableDays",
+    "inputs": [
+      40,
+      30,
+      20
+    ],
+    "expected": 50.0
+  },
+  {
+    "category": "efficiency",
+    "name": "operatingCycle",
+    "args": [
+      "inventoryDays",
+      "receivableDays"
+    ],
+    "formula": "inventoryDays+receivableDays",
+    "inputs": [
+      40,
+      30
+    ],
+    "expected": 70.0
+  },
+  {
+    "category": "efficiency",
+    "name": "fixedAssetTurnover",
+    "args": [
+      "sales",
+      "fixedAssets"
+    ],
+    "formula": "sales/fixedAssets",
+    "inputs": [
+      200,
+      50
+    ],
+    "expected": 4.0
+  },
+  {
+    "category": "efficiency",
+    "name": "workingCapitalTurnover",
+    "args": [
+      "sales",
+      "workingCapital"
+    ],
+    "formula": "sales/workingCapital",
+    "inputs": [
+      200,
+      50
+    ],
+    "expected": 4.0
+  },
+  {
+    "category": "profitability",
+    "name": "profitMargin",
+    "args": [
+      "netIncome",
+      "sales"
+    ],
+    "formula": "netIncome/sales",
+    "inputs": [
+      20,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "profitability",
+    "name": "ROA",
+    "args": [
+      "netIncome",
+      "assets"
+    ],
+    "formula": "netIncome/assets",
+    "inputs": [
+      20,
+      200
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "profitability",
+    "name": "ROE",
+    "args": [
+      "netIncome",
+      "equity"
+    ],
+    "formula": "netIncome/equity",
+    "inputs": [
+      20,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "profitability",
+    "name": "grossProfit",
+    "args": [
+      "sales",
+      "cogs"
+    ],
+    "formula": "sales-cogs",
+    "inputs": [
+      100,
+      60
+    ],
+    "expected": 40.0
+  },
+  {
+    "category": "profitability",
+    "name": "grossMargin",
+    "args": [
+      "sales",
+      "cogs"
+    ],
+    "formula": "(sales-cogs)/sales",
+    "inputs": [
+      100,
+      60
+    ],
+    "expected": 0.4
+  },
+  {
+    "category": "profitability",
+    "name": "operatingMargin",
+    "args": [
+      "ebit",
+      "sales"
+    ],
+    "formula": "ebit/sales",
+    "inputs": [
+      20,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "profitability",
+    "name": "ebitdaMargin",
+    "args": [
+      "ebitda",
+      "sales"
+    ],
+    "formula": "ebitda/sales",
+    "inputs": [
+      30,
+      100
+    ],
+    "expected": 0.3
+  },
+  {
+    "category": "profitability",
+    "name": "returnOnCapitalEmployed",
+    "args": [
+      "ebit",
+      "capitalEmployed"
+    ],
+    "formula": "ebit/capitalEmployed",
+    "inputs": [
+      20,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "profitability",
+    "name": "returnOnInvestedCapital",
+    "args": [
+      "nopat",
+      "investedCapital"
+    ],
+    "formula": "nopat/investedCapital",
+    "inputs": [
+      15,
+      100
+    ],
+    "expected": 0.15
+  },
+  {
+    "category": "profitability",
+    "name": "nopat",
+    "args": [
+      "ebit",
+      "taxRate"
+    ],
+    "formula": "ebit*(1-taxRate)",
+    "inputs": [
+      100,
+      0.25
+    ],
+    "expected": 75.0
+  },
+  {
+    "category": "profitability",
+    "name": "dupontROE",
+    "args": [
+      "margin",
+      "assetTurnover",
+      "equityMultiplier"
+    ],
+    "formula": "margin*assetTurnover*equityMultiplier",
+    "inputs": [
+      0.1,
+      2,
+      3
+    ],
+    "expected": 0.6
+  },
+  {
+    "category": "profitability",
+    "name": "dupontROE5",
+    "args": [
+      "taxBurden",
+      "interestBurden",
+      "ebitMargin",
+      "assetTurnover",
+      "equityMultiplier"
+    ],
+    "formula": "taxBurden*interestBurden*ebitMargin*assetTurnover*equityMultiplier",
+    "inputs": [
+      0.8,
+      0.5,
+      0.2,
+      2,
+      2
+    ],
+    "expected": 0.32
+  },
+  {
+    "category": "valuation",
+    "name": "priceEarningsRatio",
+    "args": [
+      "price",
+      "eps"
+    ],
+    "formula": "price/eps",
+    "inputs": [
+      20,
+      2
+    ],
+    "expected": 10.0
+  },
+  {
+    "category": "valuation",
+    "name": "marketToBookRatio",
+    "args": [
+      "price",
+      "bookValuePerShare"
+    ],
+    "formula": "price/bookValuePerShare",
+    "inputs": [
+      20,
+      10
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "valuation",
+    "name": "eVMultiple",
+    "args": [
+      "enterpriseValue",
+      "ebitda"
+    ],
+    "formula": "enterpriseValue/ebitda",
+    "inputs": [
+      200,
+      20
+    ],
+    "expected": 10.0
+  },
+  {
+    "category": "valuation",
+    "name": "marketCapitalization",
+    "args": [
+      "price",
+      "shares"
+    ],
+    "formula": "price*shares",
+    "inputs": [
+      20,
+      10
+    ],
+    "expected": 200.0
+  },
+  {
+    "category": "valuation",
+    "name": "enterpriseValue",
+    "args": [
+      "marketCap",
+      "debt",
+      "preferredStock",
+      "minorityInterest",
+      "cash"
+    ],
+    "formula": "marketCap+debt+preferredStock+minorityInterest-cash",
+    "inputs": [
+      100,
+      30,
+      10,
+      5,
+      20
+    ],
+    "expected": 125.0
+  },
+  {
+    "category": "valuation",
+    "name": "priceToSales",
+    "args": [
+      "marketCap",
+      "sales"
+    ],
+    "formula": "marketCap/sales",
+    "inputs": [
+      200,
+      100
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "valuation",
+    "name": "priceToCashFlow",
+    "args": [
+      "marketCap",
+      "cashFlow"
+    ],
+    "formula": "marketCap/cashFlow",
+    "inputs": [
+      200,
+      20
+    ],
+    "expected": 10.0
+  },
+  {
+    "category": "valuation",
+    "name": "priceToFreeCashFlow",
+    "args": [
+      "marketCap",
+      "freeCashFlow"
+    ],
+    "formula": "marketCap/freeCashFlow",
+    "inputs": [
+      200,
+      20
+    ],
+    "expected": 10.0
+  },
+  {
+    "category": "valuation",
+    "name": "evToSales",
+    "args": [
+      "enterpriseValue",
+      "sales"
+    ],
+    "formula": "enterpriseValue/sales",
+    "inputs": [
+      200,
+      100
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "valuation",
+    "name": "evToEBIT",
+    "args": [
+      "enterpriseValue",
+      "ebit"
+    ],
+    "formula": "enterpriseValue/ebit",
+    "inputs": [
+      200,
+      20
+    ],
+    "expected": 10.0
+  },
+  {
+    "category": "valuation",
+    "name": "earningsYield",
+    "args": [
+      "eps",
+      "price"
+    ],
+    "formula": "eps/price",
+    "inputs": [
+      2,
+      20
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "valuation",
+    "name": "dividendYield",
+    "args": [
+      "dividendPerShare",
+      "price"
+    ],
+    "formula": "dividendPerShare/price",
+    "inputs": [
+      2,
+      20
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "valuation",
+    "name": "dividendPayoutRatio",
+    "args": [
+      "dividends",
+      "netIncome"
+    ],
+    "formula": "dividends/netIncome",
+    "inputs": [
+      10,
+      20
+    ],
+    "expected": 0.5
+  },
+  {
+    "category": "valuation",
+    "name": "retentionRatio",
+    "args": [
+      "dividends",
+      "netIncome"
+    ],
+    "formula": "1-dividends/netIncome",
+    "inputs": [
+      10,
+      20
+    ],
+    "expected": 0.5
+  },
+  {
+    "category": "valuation",
+    "name": "basicEPS",
+    "args": [
+      "incomeAvailableToCommon",
+      "weightedAverageShares"
+    ],
+    "formula": "incomeAvailableToCommon/weightedAverageShares",
+    "inputs": [
+      100,
+      20
+    ],
+    "expected": 5.0
+  },
+  {
+    "category": "valuation",
+    "name": "bookValuePerShare",
+    "args": [
+      "commonEquity",
+      "commonShares"
+    ],
+    "formula": "commonEquity/commonShares",
+    "inputs": [
+      100,
+      20
+    ],
+    "expected": 5.0
+  },
+  {
+    "category": "valuation",
+    "name": "pegRatio",
+    "args": [
+      "pe",
+      "growthPercent"
+    ],
+    "formula": "pe/growthPercent",
+    "inputs": [
+      20,
+      10
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "cashflow",
+    "name": "freeCashFlow",
+    "args": [
+      "operatingCashFlow",
+      "capex"
+    ],
+    "formula": "operatingCashFlow-capex",
+    "inputs": [
+      100,
+      30
+    ],
+    "expected": 70.0
+  },
+  {
+    "category": "cashflow",
+    "name": "freeCashFlowToFirm",
+    "args": [
+      "nopat",
+      "depreciation",
+      "capex",
+      "increaseWorkingCapital"
+    ],
+    "formula": "nopat+depreciation-capex-increaseWorkingCapital",
+    "inputs": [
+      100,
+      20,
+      30,
+      10
+    ],
+    "expected": 80.0
+  },
+  {
+    "category": "cashflow",
+    "name": "freeCashFlowToEquity",
+    "args": [
+      "netIncome",
+      "depreciation",
+      "capex",
+      "increaseWorkingCapital",
+      "netBorrowing"
+    ],
+    "formula": "netIncome+depreciation-capex-increaseWorkingCapital+netBorrowing",
+    "inputs": [
+      100,
+      20,
+      30,
+      10,
+      5
+    ],
+    "expected": 85.0
+  },
+  {
+    "category": "cashflow",
+    "name": "cashFlowMargin",
+    "args": [
+      "operatingCashFlow",
+      "sales"
+    ],
+    "formula": "operatingCashFlow/sales",
+    "inputs": [
+      20,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "cashflow",
+    "name": "cashFlowToDebt",
+    "args": [
+      "operatingCashFlow",
+      "debt"
+    ],
+    "formula": "operatingCashFlow/debt",
+    "inputs": [
+      20,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "cashflow",
+    "name": "cashFlowToNetIncome",
+    "args": [
+      "operatingCashFlow",
+      "netIncome"
+    ],
+    "formula": "operatingCashFlow/netIncome",
+    "inputs": [
+      30,
+      20
+    ],
+    "expected": 1.5
+  },
+  {
+    "category": "cashflow",
+    "name": "capexCoverage",
+    "args": [
+      "operatingCashFlow",
+      "capex"
+    ],
+    "formula": "operatingCashFlow/capex",
+    "inputs": [
+      60,
+      30
+    ],
+    "expected": 2.0
+  },
+  {
+    "category": "cashflow",
+    "name": "freeCashFlowYield",
+    "args": [
+      "freeCashFlow",
+      "marketCap"
+    ],
+    "formula": "freeCashFlow/marketCap",
+    "inputs": [
+      20,
+      200
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "cashflow",
+    "name": "cashReturnOnAssets",
+    "args": [
+      "operatingCashFlow",
+      "assets"
+    ],
+    "formula": "operatingCashFlow/assets",
+    "inputs": [
+      20,
+      200
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "growth",
+    "name": "growthRate",
+    "args": [
+      "current",
+      "prior"
+    ],
+    "formula": "(current-prior)/prior",
+    "inputs": [
+      120,
+      100
+    ],
+    "expected": 0.2
+  },
+  {
+    "category": "growth",
+    "name": "compoundAnnualGrowthRate",
+    "args": [
+      "ending",
+      "beginning",
+      "years"
+    ],
+    "formula": "Math.pow(ending/beginning,1/years)-1",
+    "inputs": [
+      121,
+      100,
+      2
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "growth",
+    "name": "sustainableGrowthRate",
+    "args": [
+      "roe",
+      "retention"
+    ],
+    "formula": "roe*retention/(1-roe*retention)",
+    "inputs": [
+      0.2,
+      0.5
+    ],
+    "expected": 0.1111111111111111
+  },
+  {
+    "category": "growth",
+    "name": "internalGrowthRate",
+    "args": [
+      "roa",
+      "retention"
+    ],
+    "formula": "roa*retention/(1-roa*retention)",
+    "inputs": [
+      0.2,
+      0.5
+    ],
+    "expected": 0.1111111111111111
+  },
+  {
+    "category": "growth",
+    "name": "simpleReturn",
+    "args": [
+      "ending",
+      "beginning",
+      "income"
+    ],
+    "formula": "(ending-beginning+income)/beginning",
+    "inputs": [
+      110,
+      100,
+      5
+    ],
+    "expected": 0.15
+  },
+  {
+    "category": "growth",
+    "name": "annualizedReturn",
+    "args": [
+      "totalReturn",
+      "years"
+    ],
+    "formula": "Math.pow(1+totalReturn,1/years)-1",
+    "inputs": [
+      0.21,
+      2
+    ],
+    "expected": 0.1
+  },
+  {
+    "category": "financialMath",
+    "name": "futureValue",
+    "args": [
+      "principal",
+      "rate",
+      "periods"
+    ],
+    "formula": "principal*Math.pow(1+rate,periods)",
+    "inputs": [
+      100,
+      0.1,
+      2
+    ],
+    "expected": 121.0
+  },
+  {
+    "category": "financialMath",
+    "name": "presentValue",
+    "args": [
+      "future",
+      "rate",
+      "periods"
+    ],
+    "formula": "future/Math.pow(1+rate,periods)",
+    "inputs": [
+      121,
+      0.1,
+      2
+    ],
+    "expected": 100.0
+  },
+  {
+    "category": "financialMath",
+    "name": "realReturn",
+    "args": [
+      "nominal",
+      "inflation"
+    ],
+    "formula": "(1+nominal)/(1+inflation)-1",
+    "inputs": [
+      0.1,
+      0.05
+    ],
+    "expected": 0.04761904761904767
+  },
+  {
+    "category": "financialMath",
+    "name": "weightedAverageCostOfCapital",
+    "args": [
+      "equityWeight",
+      "debtWeight",
+      "costEquity",
+      "costDebt",
+      "taxRate"
+    ],
+    "formula": "equityWeight*costEquity+debtWeight*costDebt*(1-taxRate)",
+    "inputs": [
+      0.6,
+      0.4,
+      0.1,
+      0.05,
+      0.25
+    ],
+    "expected": 0.075
+  },
+  {
+    "category": "financialMath",
+    "name": "capm",
+    "args": [
+      "riskFree",
+      "beta",
+      "marketReturn"
+    ],
+    "formula": "riskFree+beta*(marketReturn-riskFree)",
+    "inputs": [
+      0.02,
+      1.5,
+      0.08
+    ],
+    "expected": 0.11
+  },
+  {
+    "category": "financialMath",
+    "name": "breakEvenUnits",
+    "args": [
+      "fixedCosts",
+      "price",
+      "variableCost"
+    ],
+    "formula": "fixedCosts/(price-variableCost)",
+    "inputs": [
+      100,
+      10,
+      5
+    ],
+    "expected": 20.0
+  },
+  {
+    "category": "financialMath",
+    "name": "contributionMargin",
+    "args": [
+      "sales",
+      "variableCosts"
+    ],
+    "formula": "(sales-variableCosts)/sales",
+    "inputs": [
+      100,
+      60
+    ],
+    "expected": 0.4
+  },
+  {
+    "category": "financialMath",
+    "name": "interestExpense",
+    "args": [
+      "principal",
+      "rate"
+    ],
+    "formula": "principal*rate",
+    "inputs": [
+      100,
+      0.05
+    ],
+    "expected": 5.0
+  },
+  {
+    "category": "distress",
+    "name": "altmanZScore",
+    "args": [
+      "workingCapitalToAssets",
+      "retainedEarningsToAssets",
+      "ebitToAssets",
+      "marketEquityToLiabilities",
+      "salesToAssets"
+    ],
+    "formula": "1.2*workingCapitalToAssets+1.4*retainedEarningsToAssets+3.3*ebitToAssets+0.6*marketEquityToLiabilities+salesToAssets",
+    "inputs": [
+      0.2,
+      0.3,
+      0.1,
+      1,
+      1
+    ],
+    "expected": 2.59
+  },
+  {
+    "category": "distress",
+    "name": "altmanZPrime",
+    "args": [
+      "workingCapitalToAssets",
+      "retainedEarningsToAssets",
+      "ebitToAssets",
+      "bookEquityToLiabilities",
+      "salesToAssets"
+    ],
+    "formula": "0.717*workingCapitalToAssets+0.847*retainedEarningsToAssets+3.107*ebitToAssets+0.420*bookEquityToLiabilities+0.998*salesToAssets",
+    "inputs": [
+      0.2,
+      0.3,
+      0.1,
+      1,
+      1
+    ],
+    "expected": 2.1262
+  },
+  {
+    "category": "distress",
+    "name": "altmanZDoublePrime",
+    "args": [
+      "workingCapitalToAssets",
+      "retainedEarningsToAssets",
+      "ebitToAssets",
+      "bookEquityToLiabilities"
+    ],
+    "formula": "6.56*workingCapitalToAssets+3.26*retainedEarningsToAssets+6.72*ebitToAssets+1.05*bookEquityToLiabilities",
+    "inputs": [
+      0.2,
+      0.3,
+      0.1,
+      1
+    ],
+    "expected": 4.012
+  }
+]
